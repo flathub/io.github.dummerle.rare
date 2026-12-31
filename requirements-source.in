@@ -3,7 +3,7 @@ certifi==2026.11.20
 charset-normalizer==3.5.3
 filelock==4.7.0
 idna==3.22
-installer==1.0.1
+installer==1.1.0
 legendary-gl @ git+https://github.com/RareDevs/legendary@f4eb86aaed33e58c1e2782201a2e9aa7a679b22c
 packaging==25.0
 pypresence==4.6.2
